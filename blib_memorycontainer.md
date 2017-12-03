@@ -7,7 +7,7 @@
 */
 void* operator new(size_t a_size)
 {
-    DEBUGLOG("%d",MemoryContainer::GetContainerIndex());
+    DEBUGLOG("%d\n",MemoryContainer::GetContainerIndex());
     return ::malloc(a_size);
 }
 
