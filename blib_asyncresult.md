@@ -4,25 +4,25 @@
 
 ```c++
 //宣言
-AsyncResult< bool > value;
+AsyncResult< bool > s_value;
 ```
 
 ```c++
 //スレッドＡ。
 
 //作成。
-value.Create(false);
+s_value.Create(false);
 
 //スレッドＢ起動。
 //(略)。
 
 //待ち。
-while(!value.Get()){}
+while(!s_value.Get()){}
 ```
 
 ```c++
 //スレッドＢ。
 
 //設定。
-value.Set(true);
+s_value.Set(true);
 ```
