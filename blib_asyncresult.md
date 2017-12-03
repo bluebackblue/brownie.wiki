@@ -17,7 +17,7 @@ value.Create(false);
 //(略)。
 
 //待ち。
-while(value.Get()){}
+while(!value.Get()){}
 ```
 
 ```c++
