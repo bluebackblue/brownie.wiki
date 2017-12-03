@@ -1,2 +1,2 @@
-* [[blib_resultant|resultant]]
-* [[atomicvalue]]
+* [[asyncresult|blib_asyncresult]]
+* [[atomicvalue|blib_atomicvalue]]
