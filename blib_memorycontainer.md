@@ -7,17 +7,15 @@
 */
 void* operator new(size_t a_size)
 {
-	DEBUGLOG("%d",MemoryContainer::GetContainerIndex());
-
-	return ::malloc(a_size);
-
+    DEBUGLOG("%d",MemoryContainer::GetContainerIndex());
+    return ::malloc(a_size);
 }
 
 /** operator delete
 */
 void operator delete(void* a_pointer)
 {
-	::free(a_pointer);
+    ::free(a_pointer);
 }
 ```
 
