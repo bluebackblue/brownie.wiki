@@ -5,7 +5,7 @@
 ```c++
 s8 t_data;
 
-RingBuffer< s8 , 16 , true > t_buffer;
+RingBuffer<s8,16,true> t_buffer;
 
 t_data = 3;
 t_buffer.CopyToBuffer(&t_data,1);
