@@ -7,10 +7,10 @@
 
 #if defined(PLATFORM_VCWIN)
 
-#include <stdio.h>
-#include <winsock2.h>
+    #include <stdio.h>
+    #include <winsock2.h>
 
-#undef SetPort
+    #undef SetPort
 
 #endif
 ```
@@ -19,8 +19,10 @@
 //初期化。
 
 #if defined(PLATFORM_VCWIN)
-WSADATA t_wsadata;
-WSAStartup(MAKEWORD(2,0),&t_wsadata);
+
+    WSADATA t_wsadata;
+    WSAStartup(MAKEWORD(2,0),&t_wsadata);
+
 #endif
 ```
 
