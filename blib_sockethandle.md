@@ -27,6 +27,8 @@
 ```
 
 ```c++
+//通信。
+
 sharedptr< SocketHandle > t_socket(new SocketHandle());
 bool t_ret_open = t_socket->OpenTcp();
 bool t_ret_connect = t_socket->ConnectTcp("github.com",80);
