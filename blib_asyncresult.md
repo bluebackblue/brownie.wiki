@@ -3,7 +3,7 @@
 ## 例
 
 ```c++
-//宣言
+//宣言。
 AsyncResult<bool> s_value;
 ```
 
