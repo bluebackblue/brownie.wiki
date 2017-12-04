@@ -4,7 +4,7 @@
 
 ```c++
 //宣言
-AsyncResult< bool > s_value;
+AsyncResult<bool> s_value;
 ```
 
 ```c++
