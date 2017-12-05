@@ -63,3 +63,15 @@ public:
     }
 };
 ```
+
+``c++
+Test_Thread::ThreadArgument t_threadargument;
+{
+}
+sharedptr<ThreadTemplate<Test_Thread>> t_thread(new ThreadTemplate<Test_Thread>());
+t_thread->Start(t_threadargument);
+
+DEBUGLOG("EndWait start\n");
+t_thread->EndWait();
+DEBUGLOG("EndWait end\n");
+```
