@@ -64,7 +64,7 @@ public:
 };
 ```
 
-``c++
+`c++
 Test_Thread::ThreadArgument t_threadargument;
 {
 }
