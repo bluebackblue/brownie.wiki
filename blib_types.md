@@ -24,7 +24,7 @@ typedef uintptr_t               AddressType;
 //要素数。
 COUNTOF
 
-//未使用変数
+//未使用変数。
 UNUSED
 
 //仮想関数でないことの明示。
@@ -36,6 +36,6 @@ nullchar
 //終端文字。
 nullwchar
 
-//ウィンドウズＡＰＩに使用するNULL
+//ウィンドウズＡＰＩに使用するNULL。
 WIN_NULL
 ```
